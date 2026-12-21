@@ -20,7 +20,7 @@ let nombre = document.querySelector("header h1");
 nombre.classList.add("nombre-destacado");
 
 // Modificar los estilos del titulo principal
-titulo.style.color = "blue";
+titulo.style.color = "red";
 titulo.style.textAlign = "center";
-titulo.style.fontSize = "35px";
+titulo.style.fontSize = "40px";
 titulo.style.backgroundColor = "lightgray";
