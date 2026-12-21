@@ -172,6 +172,16 @@ figcaption {
     border-left: 6px solid #548c3c;
 }
 
+.aviso-disponibilidad {
+    margin-top: 1rem;
+    padding: 1rem;
+    color: #315d36;
+    font-weight: 600;
+    background: white;
+    border: 1px solid #d5e6ce;
+    border-radius: 8px;
+}
+
 #informacion h3 {
     margin-top: 1.5rem;
 }
