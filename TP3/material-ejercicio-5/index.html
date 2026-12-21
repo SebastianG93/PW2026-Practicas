@@ -7,6 +7,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Centro Cultural La Estación</title>
     <link id="hoja-estilos" rel="stylesheet" href="css/estilo1.css">
+    <link rel="stylesheet" href="css/estilos-dom.css">
 </head>
 
 <body>
@@ -367,6 +368,13 @@
                               placeholder="Escribí aquí tus consultas..."></textarea>
                 </div>
 
+                <div id="apartado-condiciones">
+                    <label for="acepta-condiciones">
+                        <input type="checkbox" id="acepta-condiciones" name="condiciones">
+                        Acepto los términos y condiciones de inscripción.
+                    </label>
+                </div>
+
                 <div class="acciones-formulario">
                     <button type="reset">Limpiar</button>
                     <button type="submit">Enviar inscripción</button>
@@ -418,6 +426,7 @@
 				document.getElementById('hoja-estilos').href = rutaCSS;
 			}
 		</script>		
+        <script src="js/script.js"></script>
 
 </body>
 </html>
