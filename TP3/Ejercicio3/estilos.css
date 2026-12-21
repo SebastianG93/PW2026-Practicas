@@ -139,6 +139,12 @@ tbody tr:nth-child(even) {
     background: #333;
 }
 
+.pelicula-destacada {
+    color: #fff;
+    background: #5b2528;
+    border-left: 4px solid #ff454b;
+}
+
 tbody tr:hover {
     background: #414141;
 }
