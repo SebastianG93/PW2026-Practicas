@@ -2,7 +2,6 @@
 // Seleccionar el titulo principal del curriculum
 let titulo = document.querySelector("h1");
 
-// Modificar el contenido del titulo
 titulo.textContent = "Mi primer javaScript";
 
 // Consultar el titulo del documento
