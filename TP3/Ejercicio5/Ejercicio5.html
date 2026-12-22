@@ -1,9 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="es">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Incripcion al Curso de Ingles Basico</title>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
     <header>
@@ -88,8 +89,10 @@
     <br>
     <textarea id="comentarios" name="comentarios" rows="5" cols="40"></textarea>
     <br><br>
-    <input type="checkbox" id="condiciones" name="condiciones">
-    <label for="condiciones">Acepto los terminos y condiciones.</label>
+    <div id="condiciones-container">
+        <input type="checkbox" id="condiciones" name="condiciones">
+        <label for="condiciones">Acepto los terminos y condiciones.</label>
+    </div>
     <br><br>
     <button type="submit">Enviar inscripcion</button>
     <button type="reset">Limpiar formulario</button>
@@ -104,5 +107,6 @@
 <footer>
     <p>Curso de Ingles Basico - Formulario de inscripcion </p>
 </footer>
+<script src="script.js"></script>
 </body>
 </html>
